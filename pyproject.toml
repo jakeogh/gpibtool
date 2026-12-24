@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gpibtool"
-version = "1!0.0.1798150776"
+version = "1!0.0.1798150995"
 description = "Common functions for GPIB control"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -19,9 +19,9 @@ dependencies = [
     "bnftool @ git+https://github.com/jakeogh/bnftool@1325dba091bd13ea18ab7e4620ffeeaea7efc4a0",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@8457eb865adf1a487c345f91b218503394eeae08",
     "clicktool @ git+https://github.com/jakeogh/clicktool@175e3d4e9621c10d2077ca3ee61fc495edcddcbb",
-    "eprint @ git+https://github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
-    "globalverbose @ git+https://github.com/jakeogh/globalverbose@ed36633a3208520a523e528e9371988fc33ffea3",
-    "mptool @ git+https://github.com/jakeogh/mptool@177e94c3650316eb3d9992d6444f85e38e09e548",
+    "eprint @ git+https://github.com/jakeogh/eprint@9bab85ad76591b2d491a08b29b6b541918bb5453",
+    "globalverbose @ git+https://github.com/jakeogh/globalverbose@983c42429ba7871e3f4990e988e90bc88aec738f",
+    "mptool @ git+https://github.com/jakeogh/mptool@de9c337dd1d4137ef5a212ed437b22fbaac53dc3",
     "stdiotool @ git+https://github.com/jakeogh/stdiotool@8e1a27f26f115b6dfe1de1a7974f1aea5b04f8ad",
 ]
 requires-python = ">=3.11"
