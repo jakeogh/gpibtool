@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gpibtool"
-version = "1!0.0.1798138129"
+version = "1!0.0.1798138148"
 description = "Common functions for GPIB control"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -21,7 +21,7 @@ dependencies = [
     "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
     "eprint @ git+https://github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
     "globalverbose @ git+https://github.com/jakeogh/globalverbose@ed36633a3208520a523e528e9371988fc33ffea3",
-    "mptool @ git+https://github.com/jakeogh/mptool@70055ad8438b4d3122ff5462147c158393499cf3",
+    "mptool @ git+https://github.com/jakeogh/mptool@49d2668a32e775b77193c84194b39041b2365d0a",
     "stdiotool @ git+https://github.com/jakeogh/stdiotool@e22dbff405625082bf2f84198f73879190119c79",
 ]
 requires-python = ">=3.11"
